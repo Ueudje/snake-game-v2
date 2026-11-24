@@ -87,7 +87,7 @@ Then visit `http://localhost:8000`.
 2. Open **Settings > Pages**, choose **Deploy from a branch**, then the `main` branch and the `/ (root)` folder, and save.
 3. After a minute or two the game is live at `https://<your-name>.github.io/snake-game-v2/`.
 
-All paths are relative, so it also works from a sub-folder. After updating, refresh with Ctrl+F5 (Cmd+Shift+R on Mac) to skip the browser cache.
+All paths are relative so it also works from a sub-folder. After updating, refresh with Ctrl+F5 (Cmd+Shift+R on Mac) to skip the browser cache.
 
 ## Tweaking
 
