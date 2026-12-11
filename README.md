@@ -23,7 +23,7 @@ Keep the three files from the same version together. If they differ, the game sh
 
 | Mode | Rules |
 |---|---|
-| **Classic** | Walls are deadly. The snake speeds up every 5 points. |
+| **Classic** | Walls are deadly. The snake speeds up every 5 points, 9 ms per level, from 130 ms down to 70 ms. |
 | **Time Attack** | 60 seconds, starting at level 2. Walls wrap around. Clock foods add 5 seconds. |
 | **Daily Challenge** | Same rocks and apple order for everyone on a given (UTC) day. Reach 12 points. One best score per day. Always plays at Normal speed. |
 
@@ -31,7 +31,7 @@ Pick a mode on the start screen (or press **1 / 2 / 3**).
 
 ## Special foods
 
-They appear now and then and vanish after 9 seconds (they blink at the end). Each one has its own colour and shape.
+They appear now and then and vanish after 9 seconds (they blink for the last 3 seconds). Each one has its own colour and shape.
 
 | Food | Effect |
 |---|---|
