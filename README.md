@@ -17,7 +17,7 @@ Three modes, special foods, skins, trophies, two themes, full screen and a setti
 └── README.md
 ```
 
-Keep the three files from the same version together. If they differ, the game shows a red message at the bottom instead of failing silently.
+If `index.html` is missing a control that `js/script.js` looks up, a red message sits at the bottom instead of failing silently. `css/style.css` is not compared.
 
 ## Modes
 
