@@ -31,7 +31,7 @@ Pick a mode on the start screen (or press **1 / 2 / 3**).
 
 ## Special foods
 
-They appear now and then and vanish after 9 seconds (they blink for the last 3 seconds). Each one has its own colour and shape.
+Once the score reaches 2, each apple has a 30% chance to leave one. It vanishes after 9 seconds and blinks for the last 3. Each one has its own colour and shape.
 
 | Food | Effect |
 |---|---|
