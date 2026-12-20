@@ -61,7 +61,7 @@ The D-pad turns on automatically on touch screens. The game also pauses when you
 
 ## Settings (Menu > Settings)
 
-- **Game:** starting speed (Relaxed / Normal / Fast), pause when the window loses focus.
+- **Game:** starting speed (Relaxed adds 30 ms, Normal leaves the step alone, Fast subtracts 25 ms), pause when the window loses focus.
 - **Sound and feel:** sound on/off, volume, screen shake, vibration (phones).
 - **Display:** language (English / Français), full screen, on-screen D-pad, grid lines, high contrast.
 
