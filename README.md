@@ -36,7 +36,7 @@ Once the score reaches 2, each apple has a 30% chance to leave one. It vanishes 
 | Food | Effect |
 |---|---|
 | Golden apple | A gold star. +3 points and +3 length |
-| Blue diamond | **Slow-mo** for 6 s |
+| Blue diamond | **Slow-mo** for 6 s. Each step takes 1.6 times as long |
 | Orange hexagon | **Double points** for 9 s |
 | Violet ring | **Ghost**: pass through your own body for 5 s |
 | White clock | +5 s (Time Attack only) |
