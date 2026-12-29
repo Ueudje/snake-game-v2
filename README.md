@@ -57,7 +57,7 @@ Once the score reaches 2, each apple has a 30% chance to leave one. It vanishes 
 | Sound | M | Menu or start screen |
 | Full screen | F | Full screen button (start screen, controls row on wide screens, Menu > Settings) |
 
-The D-pad turns on automatically on touch screens. The game also pauses when you leave the tab, and resuming gives a short 2-1 countdown.
+The D-pad turns on automatically on touch screens. A round starts with a 3-2-1 countdown. The game also pauses when you leave the tab, and resuming gives a short 2-1 countdown.
 
 ## Settings (Menu > Settings)
 
