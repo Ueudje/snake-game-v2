@@ -57,7 +57,7 @@ Once the score reaches 2, each apple has a 30% chance to leave one. It vanishes 
 | Sound | M | Menu or start screen |
 | Full screen | F | Full screen button (start screen, controls row on wide screens, Menu > Settings) |
 
-Quick presses are kept, up to 2 turns, and used one per step. The D-pad turns on automatically on touch screens. A round starts with a 3-2-1 countdown, and resuming gives a 2-1. Each number stays for 350 ms, then GO stays for 450 ms. The game also pauses when you leave the tab.
+Quick presses are kept, up to 2 turns, and used one per step. A swipe counts after the finger moves 18 pixels. The D-pad turns on automatically on touch screens. A round starts with a 3-2-1 countdown, and resuming gives a 2-1. Each number stays for 350 ms, then GO stays for 450 ms. The game also pauses when you leave the tab.
 
 ## Settings (Menu > Settings)
 
